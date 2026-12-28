@@ -43,3 +43,6 @@ Le traduzioni nuove in tedesco, polacco e lettone andrebbero rilette da un madre
 ## Online
 https://pxh2407.github.io/siamotuttieuropei/v2/ (pubblicata il 28/12/2026 dalla pagina di caricamento di github.com). La v1 resta all'indirizzo di sempre.
 Le emoji recenti (es. il ceppo di legno, Unicode 13) non si vedono su Windows 10: per il Legname si usa l'abete.
+
+## Aggiornamento del 28/12/2026 (pomeriggio)
+Rimesso nella barra il pulsante "↺ Nuova partita" della v1, che era stato sostituito da "🏠 Menu". Nuova partita = conferma, cancella la partita in corso e riapre la scelta dei giocatori (`?nuova=1`). Menu = torna alla schermata iniziale lasciando la partita salvata. Sul telefono i pulsanti della barra mostrano solo l'icona. L'ospite a distanza non vede "Nuova partita", come nella v1.
