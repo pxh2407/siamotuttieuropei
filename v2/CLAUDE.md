@@ -37,5 +37,9 @@ Ordine: stile → pagina → PeerJS e qrcode-generator → `MAPPA` → domande e
 - Salvataggi: `steV2Partita`, `steV2Opzioni`, `steV2Conquiste`, `steV2Lingua`.
 
 ## Collaudo del 28/12/2026
-Partite complete giocate da un robot in it, en, de, pl, lv (da 1 a 6 giocatori): zero errori. Salvataggio/ripresa, tempo scaduto, scambio, consegna, tastiera, telefono 390 px. Gioco a distanza provato su due schede con un collegamento SIMULATO (avvio, turni, chat, caduta e rientro, finale): resta da provare tra due dispositivi veri.
+Partite complete giocate da un robot in it, en, de, pl, lv (da 1 a 6 giocatori): zero errori. Salvataggio/ripresa, tempo scaduto, scambio, consegna, tastiera, telefono 390 px. Gioco a distanza: partita, caduta e rientro, finale con collegamento simulato; ingresso dal link, turno, dado e chat anche con il collegamento VERO (PeerJS) tra due schede dello stesso PC. Resta da provare tra due dispositivi diversi.
 Le traduzioni nuove in tedesco, polacco e lettone andrebbero rilette da un madrelingua.
+
+## Online
+https://pxh2407.github.io/siamotuttieuropei/v2/ (pubblicata il 28/12/2026 dalla pagina di caricamento di github.com). La v1 resta all'indirizzo di sempre.
+Le emoji recenti (es. il ceppo di legno, Unicode 13) non si vedono su Windows 10: per il Legname si usa l'abete.
