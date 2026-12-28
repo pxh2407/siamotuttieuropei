@@ -1,0 +1,15 @@
+{
+  "id": "siamotuttieuropei-v2",
+  "name": "Siamo Tutti Europei 2",
+  "short_name": "Europei 2",
+  "description": "Attraversa 15 Paesi su una vera carta d'Europa: merci, frontiere e quiz di cultura europea.",
+  "start_url": ".",
+  "scope": ".",
+  "display": "standalone",
+  "background_color": "#B4D4E2",
+  "theme_color": "#0a3a9e",
+  "icons": [
+    { "src": "icon-192.png", "sizes": "192x192", "type": "image/png" },
+    { "src": "icon-512.png", "sizes": "512x512", "type": "image/png" }
+  ]
+}
